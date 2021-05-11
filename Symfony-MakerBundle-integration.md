@@ -1,4 +1,4 @@
-Integration with [Symfony MakerBundle](https://symfony.com/doc/current/bundles/SymfonyMakerBundle/index.html) speeds up time needed to implement your custom field type based on provided abstractions.  
+Integration with [Symfony MakerBundle](https://symfony.com/doc/current/bundles/SymfonyMakerBundle/index.html) speeds up time needed to implement your custom field type based on provided abstractions. 
 
 `make:ibexa:textline-field-type` allows to scaffold new field type based on `AdamWojs\IbexaFormattedTextLineBundle\FieldType\FormattedTextLine\Type`. 
 
@@ -114,8 +114,12 @@ services:
             - { name: ezplatform.field_type.form_mapper.value, fieldType: postalcode }
 ```
 
+**(!) Please remember to import generated services definition in your `config/service.yaml`**:
 
-
+```yaml
+ imports:
+     - { resource: services/fieldtype/** }
+```
 
 
 
