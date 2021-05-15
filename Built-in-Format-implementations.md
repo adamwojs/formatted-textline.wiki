@@ -22,5 +22,7 @@ services:
     app.field_type.custom_text_line.format:
         class: AdamWojs\IbexaFormattedTextLineBundle\FieldType\FormattedTextLine\Format\PatternFormat
         arguments:
-            $pattern: '/^[0-9]{2}-[0-9]{3}$/'  
+            $pattern: '/^[0-9]{2}-[0-9]{3}$/'
+            $mask: '00-000'
+            $examples: ['31-123', '40-079']    
 ```
