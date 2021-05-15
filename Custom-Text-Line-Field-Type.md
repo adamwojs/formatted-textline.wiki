@@ -45,6 +45,16 @@ final class Format implements Format
         // Validate value against pattern here !
         return preg_match(self::PATTERN, $text) !== 0;
     }
+
+    public function getMask(FieldDefinition $fieldDefinition): ?string
+    {
+        return '00-000';
+    }
+
+    public function getExamples(FieldDefinition $fieldDefinition): array
+    {
+        return ['40-079', '31-123'];
+    }
 }
 ```
 
