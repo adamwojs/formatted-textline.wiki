@@ -76,6 +76,16 @@ final class Format implements FormatInterface
     {
         return true;
     }
+
+    public function getMask(FieldDefinition $fieldDefinition): ?string
+    {
+        return null;
+    }
+
+    public function getExamples(FieldDefinition $fieldDefinition): array
+    {
+        return [];
+    }
 }
 ```
 
@@ -110,6 +120,8 @@ services:
 
     app.field_type.postalcode.form_mapper.value:
         class: AdamWojs\IbexaFormattedTextLineBundle\Form\Mapper\FormattedTextLine\FieldValueFormMapper
+        arguments:
+            $format: '@app.field_type.postalcode.format'
         tags:
             - { name: ezplatform.field_type.form_mapper.value, fieldType: postalcode }
 ```
