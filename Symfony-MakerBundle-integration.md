@@ -30,17 +30,27 @@ Options:
 
 #### Example
 
-First run 
+First add Symfony MakerBundle to your project, if you haven't done this before. Run  
 
 ```sh
 composer require symfony/maker-bundle --dev
 ```
 
-to add Symfony MakerBundle to your project. 
+and then enable the bundle by adding it to the list of registered bundles in the config/bundles.php file of your project:
 
-Next run 
 
+```php
+<?php
+
+return [
+    // ...
+    Symfony\Bundle\MakerBundle\MakerBundle::class => ['dev' => true],
+];
 ```
+
+Now you can create field type using: 
+
+```sh
 php bin/console make:ibexa:textline-field-type PostalCode
 ```
 
