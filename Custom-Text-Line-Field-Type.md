@@ -1,4 +1,4 @@
-`adamwojs/ibexa-formatted-textline` provides an abstract implementation for the field types which value is represented as `string` e.g postcode code, phone number, e-mail, isbn 
+`adamwojs/ibexa-formatted-textline` provides an abstract implementation for the field types which value is represented as `string` e.g postal code, phone number, e-mail, isbn 
 
 ## Example
 
