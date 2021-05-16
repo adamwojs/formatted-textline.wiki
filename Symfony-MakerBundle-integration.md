@@ -30,13 +30,25 @@ Options:
 
 #### Example
 
-Command `php bin/console make:ibexa:textline-field-type PostalCode` will create in your project:
+First run 
+
+```sh
+composer require symfony/maker-bundle --dev
+```
+
+to add Symfony MakerBundle to your project. 
+
+Next run 
+
+```
+php bin/console make:ibexa:textline-field-type PostalCode
+```
+
+This command will generate the following files:
 
 * src/FieldType/PostalCode/Type.php
 * src/FieldType/PostalCode/Format.php
 * config/services/fieldtype/postalcode.yaml
-
-with the following content
 
 ##### src/FieldType/PostalCode/Type.php
 
